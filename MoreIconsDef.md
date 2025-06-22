@@ -9,7 +9,7 @@ Each def is called for every row in the trading list. It is up to the def to onl
 		<searchValueCallbackHandler>My.Namespace:Method</searchValueCallbackHandler>
 	</DynamicTradeInterface.Defs.MoreIconsDef>
 ```
-XSD schema can be found [here](https://github.com/Zeracronius/DynamicTradeInterface/blob/master/1.6/Schemas/TradeValidationDef.xsd).
+XSD schema can be found [here](https://github.com/Zeracronius/DynamicTradeInterface/blob/master/1.6/Schemas/MoreIconsDef.xsd).
 
 ### getIconsCallbackHandler
 Colon-based method identifier string for the method called when retrieving icons.
