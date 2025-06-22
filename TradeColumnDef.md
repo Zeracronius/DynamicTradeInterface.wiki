@@ -1,4 +1,3 @@
-# TradeColumnDef 
 The TradeColumnDef is used to define regular columns that can be selected and shown in the trade window. Callback handlers are used to provide references to C# functions to supply functionality to the column.
 
 Below, you will find a list and short description of all the members supported by the column definition.
