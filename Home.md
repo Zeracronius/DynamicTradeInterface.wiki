@@ -2,6 +2,6 @@ Dynamic Trade Interface supplies a number of ways for other mods to integrate an
 It does, however, still require C#.
 
 These include
-* Columns
+* [Columns](https://github.com/Zeracronius/DynamicTradeInterface/wiki/TradeColumnDef)
 * Trade confirmations
 * Additional icons
