@@ -4,4 +4,4 @@ It does, however, still require C#.
 These include
 * [Columns](https://github.com/Zeracronius/DynamicTradeInterface/wiki/TradeColumnDef)
 * [Trade confirmations](https://github.com/Zeracronius/DynamicTradeInterface/wiki/TradeValidationDef)
-* Additional icons
+* [Additional icons](https://github.com/Zeracronius/DynamicTradeInterface/wiki/MoreIconsDef)
