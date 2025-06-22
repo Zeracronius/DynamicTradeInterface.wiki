@@ -1,4 +1,4 @@
-TradeValidationDef allows a mod to either block trade, or show a prompt/confirmation popup window.
+TradeValidationDef allows a mod to block trade with a popup window.
 
 ```xml
 	<DynamicTradeInterface.Defs.TradeValidationDef>
