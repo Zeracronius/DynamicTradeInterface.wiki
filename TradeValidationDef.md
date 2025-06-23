@@ -1,4 +1,6 @@
-TradeValidationDef allows a mod to block trade with a popup window.
+TradeValidationDef allows a mod to show a warning when player is confirming trade.
+
+This is for example used for warn the player that they are trying to sell more than the trader can afford, or if they are about to gift or sell eltex in Vanilla Psycasts Expanded.
 
 ```xml
 	<DynamicTradeInterface.Defs.TradeValidationDef>
